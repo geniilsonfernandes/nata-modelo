@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#1c1b1a"/>
+  <!-- Troque pelo símbolo do app: formas cheias e simples em #f3e9dd, entre 100 e 412, com um único detalhe em #f58350. -->
+  <g id="simbolo">
+    <rect x="136" y="136" width="240" height="240" rx="72" fill="#f3e9dd"/>
+    <circle cx="256" cy="256" r="52" fill="#f58350"/>
+  </g>
+</svg>
